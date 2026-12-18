@@ -137,3 +137,6 @@ kbd{font:inherit;font-size:.85em;border:1px solid var(--line);border-bottom-widt
 .tag.flag{color:var(--warn);border-color:var(--warn);font-weight:600}
 .note.flagnote{border-left-color:var(--bad);background:var(--bad-soft)}
 .flagmark,.flagtxt{color:var(--warn)}
+#sync-code{width:100%;box-sizing:border-box;margin-top:10px;font:12px/1.4 ui-monospace,Consolas,monospace;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical;word-break:break-all}
+#sync-msg.ok{color:var(--ok)}#sync-msg.bad{color:var(--bad)}
+.btns .primary{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:600}

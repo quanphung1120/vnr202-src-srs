@@ -250,7 +250,7 @@ function grade(q) {
     // Lần chấm đầu tiên trong ngày: cập nhật lịch SM-2
     const n = sm2(old, q);
     n.seen = (old ? old.seen : 0) + 1;
-    n.lastDay = t; n.lastQ = q;
+    n.lastDay = t; n.lastQ = q; n.ts = Date.now();
     S.cards[id] = n;
     if (!old) d.newDone++;
     // Số lần cần đúng thêm trong ngày (giống Quizlet: sai thì phải đúng 2 lần mới thuộc)
@@ -259,6 +259,7 @@ function grade(q) {
   } else {
     if (!(id in d.pool)) d.order.push(id);
     d.pool[id] = cur.correct ? Math.max(0, (d.pool[id] || 1) - 1) : 2;
+    old.ts = Date.now();
   }
   S.log[t] = (S.log[t] || 0) + 1;
   const r = d.round;
@@ -368,14 +369,73 @@ $('#b-export').onclick = () => {
   a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' }));
   a.download = `vnr202-src-srs-${new Date().toISOString().slice(0, 10)}.json`; a.click();
 };
+/* ---------- Gộp tiến trình giữa các máy ----------
+   Với mỗi câu giữ bản được học gần nhất (theo thời điểm chấm), nên gộp nhiều lần
+   hay gộp theo chiều nào cũng không làm mất dữ liệu. */
+const SUBJ = 'VNR202';
+const stamp = c => c ? (c.ts || 0) || ((c.lastDay || 0) * 86400000 + (c.seen || 0)) : -1;
+function mergeIn(inc) {
+  inc = normalize(inc);
+  let upd = 0, add = 0;
+  for (const [id, c] of Object.entries(inc.cards)) {
+    const mine = S.cards[id];
+    if (!mine) { S.cards[id] = c; add++; }
+    else if (stamp(c) > stamp(mine)) { S.cards[id] = c; upd++; }
+  }
+  for (const [day, n] of Object.entries(inc.log)) S.log[day] = Math.max(S.log[day] || 0, n);
+  // Câu đang phải hỏi lại trong hôm nay ở máy kia
+  const d = daily(), o = inc.daily;
+  if (o && o.day === d.day && o.pool) for (const [id, n] of Object.entries(o.pool)) {
+    if (!(id in d.pool)) { d.pool[id] = n; if (!d.order.includes(id)) d.order.push(id); }
+    else if (S.cards[id] === inc.cards[id]) d.pool[id] = n;
+  }
+  if (d.round && d.round.i === 0) d.round = null;
+  save(); cur = null;
+  return { add, upd };
+}
+const b64 = u8 => { let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode(...u8.subarray(i, i + 0x8000)); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+const unb64 = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+async function pipe(u8, stream) { return new Uint8Array(await new Response(new Blob([u8]).stream().pipeThrough(stream)).arrayBuffer()); }
+async function makeCode() {
+  const d = daily();
+  const data = { cards: S.cards, log: S.log, daily: { day: d.day, pool: d.pool } };
+  const raw = new TextEncoder().encode(JSON.stringify(data));
+  const z = typeof CompressionStream === 'function' ? await pipe(raw, new CompressionStream('deflate-raw')) : null;
+  return z ? `${SUBJ}.z.${b64(z)}` : `${SUBJ}.j.${b64(raw)}`;
+}
+async function readCode(code) {
+  const m = code.replace(/\s+/g, '').match(/^([A-Z0-9]+)\.([zj])\.([A-Za-z0-9_-]+)$/);
+  if (!m) throw new Error('Mã không hợp lệ.');
+  if (m[1] !== SUBJ) throw new Error(`Đây là mã của môn ${m[1]}, không phải ${SUBJ}.`);
+  let u8 = unb64(m[3]);
+  if (m[2] === 'z') {
+    if (typeof DecompressionStream !== 'function') throw new Error('Trình duyệt này quá cũ để đọc mã. Hãy dùng cách xuất/nhập file.');
+    u8 = await pipe(u8, new DecompressionStream('deflate-raw'));
+  }
+  return JSON.parse(new TextDecoder().decode(u8));
+}
+const syncMsg = (t, bad) => { const el = $('#sync-msg'); el.textContent = t; el.className = 'muted' + (bad ? ' bad' : ' ok'); };
+const doneMsg = r => `Đã gộp: thêm ${r.add} câu, cập nhật ${r.upd} câu từ máy kia.` + (r.add + r.upd ? '' : ' (Không có gì mới.)');
+$('#b-code').onclick = async () => {
+  const code = await makeCode();
+  const box = $('#sync-code'); box.value = code; box.select();
+  syncMsg('Mã ở ô bên dưới – hãy sao chép thủ công nếu chưa tự sao chép được.');
+  const ok = await Promise.race([navigator.clipboard ? navigator.clipboard.writeText(code).then(() => true, () => false) : false, new Promise(r => setTimeout(() => r(false), 1500))]);
+  if (ok) syncMsg(`Đã sao chép mã (${code.length} ký tự). Dán vào Zalo/ghi chú rồi mở trang này trên máy kia và bấm "Gộp từ mã".`);
+};
+$('#b-merge').onclick = async () => {
+  const v = $('#sync-code').value.trim();
+  if (!v) return syncMsg('Dán mã đồng bộ từ máy kia vào ô bên dưới trước.', true);
+  try { const r = mergeIn(await readCode(v)); $('#sync-code').value = ''; syncMsg(doneMsg(r)); }
+  catch (e) { syncMsg(e.message && /^[A-ZĐ]/.test(e.message) ? e.message : 'Mã không hợp lệ hoặc bị thiếu (hãy sao chép đủ cả đoạn).', true); }
+};
 $('#b-import').onchange = async e => {
   const f = e.target.files[0]; if (!f) return;
   try {
     const data = JSON.parse(await f.text());
     if (!data || typeof data.cards !== 'object') throw 0;
-    if (!confirm('Thay tiến trình hiện tại bằng file này?')) return;
-    S = normalize(data); save(); cur = null; renderSettings(); alert('Đã nhập tiến trình.');
-  } catch { alert('File không hợp lệ.'); }
+    syncMsg(doneMsg(mergeIn(data)));
+  } catch { syncMsg('File không hợp lệ.', true); }
   e.target.value = '';
 };
 $('#b-reset').onclick = () => {
