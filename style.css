@@ -134,3 +134,6 @@ kbd{font:inherit;font-size:.85em;border:1px solid var(--line);border-bottom-widt
 .dot.ch4,.tag.ch4{--c:#e69138}.dot.ch5,.tag.ch5{--c:#8e7cc3}.dot.ch6,.tag.ch6{--c:#45818e}.dot.ch7,.tag.ch7{--c:#cc4125}
 .tag.ch4,.tag.ch5,.tag.ch6,.tag.ch7{color:var(--c);border-color:var(--c);font-weight:600}
 .note{white-space:pre-line}
+.tag.flag{color:var(--warn);border-color:var(--warn);font-weight:600}
+.note.flagnote{border-left-color:var(--bad);background:var(--bad-soft)}
+.flagmark,.flagtxt{color:var(--warn)}

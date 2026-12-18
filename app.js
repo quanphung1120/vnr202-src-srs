@@ -161,6 +161,7 @@ function renderStudy() {
     relearn: `<span class="tag relearn">Hỏi lại · cần đúng ${need} lần nữa</span>` }[kind];
   const c = S.cards[q.id];
   let html = `<div class="card"><div class="meta">${kindTag}<span class="tag ch${q.chapter}">${CH_NAME[q.chapter]}</span><span class="tag">Câu ${q.num}</span>` +
+    (q.flag ? `<span class="tag flag" title="Đáp án trong tài liệu chưa chắc chắn">⚠ Đáp án chưa chắc</span>` : '') +
     (multi ? `<span class="tag multi">Chọn ${q.ans.length} đáp án</span>` : '') +
     (c ? `<span class="tag">EF ${c.ef.toFixed(2)}</span>` : '') + `</div>` +
     `<p class="stem">${stemOf(q)}</p><div class="opts${multi ? ' multi' : ''}">`;
@@ -177,6 +178,7 @@ function renderStudy() {
     html += `<div class="actions"><button class="primary" id="check" ${cur.sel.size ? '' : 'disabled'}>Kiểm tra</button></div>`;
   } else {
     html += `<div class="verdict ${cur.correct ? 'ok' : 'bad'}">${cur.correct ? '✓ Chính xác' : '✗ Chưa đúng — đáp án: ' + q.ans.join(', ') + '. Câu này sẽ được hỏi lại ở vòng sau.'}</div>`;
+    if (q.flag) html += `<div class="note flagnote"><b>⚠ Đáp án chưa chắc chắn</b>\n${esc(q.flag)}</div>`;
     if (q.note) html += `<div class="note"><b>Ghi chú / kiểu hỏi khác</b>\n${esc(q.note)}</div>`;
     if (q.imgs.length) html += `<div class="imgs">${q.imgs.map(s => `<img src="${s}" alt="Ghi nhớ câu ${q.num}" loading="lazy">`).join('')}</div>`;
     const opts = gradeOptions();
@@ -326,14 +328,14 @@ function renderList() {
 }
 function renderRows() {
   const ch = $('#f-chap').value, st = $('#f-state').value, term = $('#f-q').value.trim().toLowerCase();
-  const rows = Q.filter(q => (!ch || q.chapter == ch) && (!st || stateOf(q.id) === st) &&
+  const rows = Q.filter(q => (!ch || q.chapter == ch) && (!st || (st === 'flag' ? q.flag : stateOf(q.id) === st)) &&
     (!term || (q.q + ' ' + q.opts.map(o => o.t).join(' ')).toLowerCase().includes(term)));
   $('#qlist').innerHTML = rows.map(q => {
     const s = stateOf(q.id), c = S.cards[q.id];
     const ans = q.opts.filter(o => q.ans.includes(o.k)).map(o => `${o.k}. ${esc(o.t)}`).join('<br>');
-    return `<details class="qrow"><summary><span class="num"><i class="dot ch${q.chapter}"></i>${q.num}</span><span class="txt">${stemOf(q, true)}</span>
+    return `<details class="qrow"><summary><span class="num"><i class="dot ch${q.chapter}"></i>${q.num}</span><span class="txt">${q.flag ? '<b class="flagmark" title="Đáp án chưa chắc">⚠</b> ' : ''}${stemOf(q, true)}</span>
       <span class="st" style="background:${STATE_COLOR[s]}">${STATE_LABEL[s]}</span></summary>
-      <div class="body"><div class="a">${ans}</div>
+      <div class="body"><div class="a">${ans}</div>${q.flag ? `<div class="m flagtxt">⚠ ${esc(q.flag)}</div>` : ''}
       ${c ? `<div class="m">EF ${c.ef.toFixed(2)} · khoảng ${fmtIvl(c.interval)} · lặp ${c.reps} · quên ${c.lapses} lần · ôn tiếp ${dayStr(c.due)}</div>` : ''}</div></details>`;
   }).join('') || '<p class="muted">Không có câu nào khớp.</p>';
 }

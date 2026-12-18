@@ -27,6 +27,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -56,6 +57,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -85,6 +87,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -114,6 +117,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -143,6 +147,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -172,6 +177,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -201,6 +207,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -230,6 +237,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -259,6 +267,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -288,6 +297,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -317,6 +327,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -346,6 +357,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -375,6 +387,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -404,6 +417,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -433,6 +447,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -462,6 +477,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -493,6 +509,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -518,6 +535,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "Chủ đề chính thức Đại hội XIII: \"Tăng cường xây dựng, chỉnh đốn Đảng và hệ thống chính trị trong sạch, vững mạnh; khơi dậy khát vọng phát triển đất nước…\". A thiếu \"xây dựng\", B ghi \"ý chí và quyết tâm\" thay cho \"khát vọng\"; phương án C bị cắt cụt trong tài liệu. Giữ B theo tài liệu.",
 "imgs": []
 },
 {
@@ -547,6 +565,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -576,6 +595,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -605,6 +625,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -634,6 +655,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -663,6 +685,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -692,6 +715,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -721,6 +745,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -750,6 +775,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -779,6 +805,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -808,6 +835,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -837,6 +865,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -866,6 +895,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -895,6 +925,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -924,6 +955,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -953,6 +985,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -982,6 +1015,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1011,6 +1045,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1041,6 +1076,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1070,6 +1106,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1099,6 +1136,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1128,6 +1166,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1157,6 +1196,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1186,6 +1226,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1215,6 +1256,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1244,6 +1286,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1273,6 +1316,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1302,6 +1346,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1331,6 +1376,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1360,6 +1406,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1389,6 +1436,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1418,6 +1466,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1447,6 +1496,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1476,6 +1526,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1506,6 +1557,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "(câu này cả A. An Nam Cộng sản Đảng và B. Đông Dương Cộng sản Đảng đều đúng.)",
+"flag": "",
 "imgs": []
 },
 {
@@ -1535,6 +1587,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1564,6 +1617,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1593,6 +1647,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1622,6 +1677,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1651,6 +1707,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1680,6 +1737,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1709,6 +1767,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1738,6 +1797,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1767,6 +1827,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1796,6 +1857,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1825,6 +1887,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1854,6 +1917,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1883,6 +1947,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1912,6 +1977,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1941,6 +2007,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1970,6 +2037,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -1999,6 +2067,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2028,6 +2097,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2057,6 +2127,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2086,6 +2157,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2115,6 +2187,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2144,6 +2217,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2173,6 +2247,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2202,6 +2277,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2231,6 +2307,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2260,6 +2337,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2289,6 +2367,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2318,6 +2397,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2347,6 +2427,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2376,6 +2457,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2405,6 +2487,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2434,6 +2517,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2463,6 +2547,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2492,6 +2577,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2521,6 +2607,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2550,6 +2637,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2579,6 +2667,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2608,6 +2697,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "(Hội nghị Trung ương 6 (11/1939) mở đầu quá trình chuyển hướng. Hội nghị Trung ương 7 (11/1940) tiếp tục phát triển hướng này. Hội nghị Trung ương 8 (5/1941) hoàn thiện chủ trương chuyển hướng chiến lược.)",
+"flag": "",
 "imgs": []
 },
 {
@@ -2637,6 +2727,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2666,6 +2757,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2695,6 +2787,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2724,6 +2817,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2753,6 +2847,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2782,6 +2877,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2811,6 +2907,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2840,6 +2937,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2869,6 +2967,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2898,6 +2997,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2927,6 +3027,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2956,6 +3057,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -2985,6 +3087,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3014,6 +3117,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3043,6 +3147,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3072,6 +3177,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3101,6 +3207,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3130,6 +3237,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3159,6 +3267,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3188,6 +3297,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3217,6 +3327,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "( Chiến tranh cục bộ là gì =>Cuộc chiến tranh xâm lược kiểu mới, tiến hành bằng lực lượng quân đội Mỹ, quân đồng minh và quân đội Sài Gòn)",
+"flag": "",
 "imgs": []
 },
 {
@@ -3246,6 +3357,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3275,6 +3387,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3304,6 +3417,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3333,6 +3447,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3362,6 +3477,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3387,6 +3503,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3416,6 +3533,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3445,6 +3563,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3474,6 +3593,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3503,6 +3623,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3532,6 +3653,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "=> Nguyễn Tất Thành tham gia Đảng Xã hội Pháp vào thời gian nào?",
+"flag": "",
 "imgs": []
 },
 {
@@ -3561,6 +3683,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3590,6 +3713,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3619,6 +3743,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3648,6 +3773,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3677,6 +3803,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3706,6 +3833,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3735,6 +3863,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3764,6 +3893,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3793,6 +3923,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3823,6 +3954,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3852,6 +3984,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3881,6 +4014,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3910,6 +4044,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3939,6 +4074,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3968,6 +4104,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -3997,6 +4134,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4022,6 +4160,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4051,6 +4190,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4080,6 +4220,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4109,6 +4250,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "(Sự kiện nào diễn ra vào ngày 19 tháng 8 năm 1945)",
+"flag": "",
 "imgs": []
 },
 {
@@ -4138,6 +4280,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4167,6 +4310,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4196,6 +4340,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4225,6 +4370,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4254,6 +4400,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4283,6 +4430,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4316,6 +4464,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4345,6 +4494,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4374,6 +4524,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4403,6 +4554,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4432,6 +4584,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4461,6 +4614,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Tổng Bí thư của Đảng được bầu tại Hội nghị Trung ương tháng 10/1930 là:)",
+"flag": "",
 "imgs": []
 },
 {
@@ -4490,6 +4644,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4519,6 +4674,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4548,6 +4704,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4577,6 +4734,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4606,6 +4764,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4635,6 +4794,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4664,6 +4824,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4693,6 +4854,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4722,6 +4884,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4751,6 +4914,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4776,6 +4940,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4805,6 +4970,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4834,6 +5000,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4863,6 +5030,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4892,6 +5060,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4921,6 +5090,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4950,6 +5120,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -4979,6 +5150,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5008,6 +5180,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Người soạn thảo Luận cương chính trị của Đảng Cộng sản Đông Dương (10/1930) là:)",
+"flag": "",
 "imgs": []
 },
 {
@@ -5037,6 +5210,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5066,6 +5240,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5095,6 +5270,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5124,6 +5300,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5153,6 +5330,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5182,6 +5360,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5211,6 +5390,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5240,6 +5420,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5269,6 +5450,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5298,6 +5480,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5327,6 +5510,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5356,6 +5540,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5385,6 +5570,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5414,6 +5600,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5443,6 +5630,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5472,6 +5660,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5501,6 +5690,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5530,6 +5720,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5559,6 +5750,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5588,6 +5780,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5617,6 +5810,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5646,6 +5840,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5675,6 +5870,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5704,6 +5900,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5733,6 +5930,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5762,6 +5960,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5791,6 +5990,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5820,6 +6020,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5849,6 +6050,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5878,6 +6080,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5907,6 +6110,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5936,6 +6140,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5965,6 +6170,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -5994,6 +6200,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6023,6 +6230,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6052,6 +6260,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6081,6 +6290,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6110,6 +6320,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6139,6 +6350,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "( đáp án theo sách nha)",
+"flag": "",
 "imgs": []
 },
 {
@@ -6168,6 +6380,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6197,6 +6410,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6226,6 +6440,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6255,6 +6470,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6284,6 +6500,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6313,6 +6530,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6342,6 +6560,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6371,6 +6590,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6400,6 +6620,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6429,6 +6650,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6458,6 +6680,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6487,6 +6710,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6516,6 +6740,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6545,6 +6770,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6574,6 +6800,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6603,6 +6830,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6628,6 +6856,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6657,6 +6886,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6686,6 +6916,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6715,6 +6946,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6744,6 +6976,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6773,6 +7006,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6802,6 +7036,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6831,6 +7066,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6860,6 +7096,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6889,6 +7126,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6918,6 +7156,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6947,6 +7186,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -6976,6 +7216,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7005,6 +7246,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7030,6 +7272,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7059,6 +7302,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7088,6 +7332,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7117,6 +7362,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7146,6 +7392,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7175,6 +7422,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7204,6 +7452,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7233,6 +7482,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7258,6 +7508,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7287,6 +7538,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7316,6 +7568,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7345,6 +7598,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7374,6 +7628,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7403,6 +7658,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7432,6 +7688,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7461,6 +7718,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7490,6 +7748,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "(Trong giai đoạn 1947 - 1949, cuộc kháng chiến chống Pháp của nhân dân ta \"dựa vào.... \")",
+"flag": "",
 "imgs": []
 },
 {
@@ -7519,6 +7778,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7548,6 +7808,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7577,6 +7838,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7606,6 +7868,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7635,6 +7898,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7664,6 +7928,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7693,6 +7958,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7722,6 +7988,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7751,6 +8018,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7780,6 +8048,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7809,6 +8078,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7838,6 +8108,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7867,6 +8138,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7896,6 +8168,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7925,6 +8198,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7954,6 +8228,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -7983,6 +8258,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8012,6 +8288,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "(đàm phán diễn ra trong bao nhiêu ngày=>75 ngày)",
+"flag": "",
 "imgs": []
 },
 {
@@ -8041,6 +8318,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8070,6 +8348,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8099,6 +8378,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8128,6 +8408,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8157,6 +8438,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8186,6 +8468,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8215,6 +8498,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8244,6 +8528,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8273,6 +8558,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8302,6 +8588,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8331,6 +8618,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8360,6 +8648,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8389,6 +8678,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8418,6 +8708,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8447,6 +8738,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8476,6 +8768,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8505,6 +8798,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8534,6 +8828,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8563,6 +8858,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8592,6 +8888,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8621,6 +8918,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8650,6 +8948,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8679,6 +8978,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8708,6 +9008,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8737,6 +9038,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8766,6 +9068,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8795,6 +9098,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8824,6 +9128,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8853,6 +9158,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8882,6 +9188,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8911,6 +9218,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8940,6 +9248,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8969,6 +9278,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -8998,6 +9308,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9027,6 +9338,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9056,6 +9368,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9085,6 +9398,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9114,6 +9428,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9143,6 +9458,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9172,6 +9488,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9201,6 +9518,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9230,6 +9548,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9259,6 +9578,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9288,6 +9608,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9317,6 +9638,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "Nhãn phương án D bị thiếu trong tài liệu, đã tách lại. Đáp án B chưa xác nhận được bằng nguồn trực tiếp (độ tin cậy trung bình).",
 "imgs": []
 },
 {
@@ -9346,6 +9668,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9375,6 +9698,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9404,6 +9728,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9433,6 +9758,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9462,6 +9788,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9491,6 +9818,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9520,6 +9848,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9549,6 +9878,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9578,6 +9908,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9607,6 +9938,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9636,6 +9968,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9665,6 +9998,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "(Khái niệm “kinh tế thị trường định hướng xã hội chủ nghĩa” được Đảng đưa vào văn kiện lần đầu tiên ở Đại hội nào)",
+"flag": "",
 "imgs": []
 },
 {
@@ -9694,6 +10028,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9723,6 +10058,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9752,6 +10088,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9781,6 +10118,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9810,6 +10148,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9839,6 +10178,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9868,6 +10208,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9897,6 +10238,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9926,6 +10268,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9955,6 +10298,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -9984,6 +10328,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10013,6 +10358,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10042,6 +10388,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10071,6 +10418,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10100,6 +10448,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10129,6 +10478,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10158,6 +10508,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10187,6 +10538,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10216,6 +10568,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10245,6 +10598,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10274,6 +10628,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10303,6 +10658,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10328,6 +10684,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10357,6 +10714,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10386,6 +10744,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10415,6 +10774,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10444,6 +10804,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10473,6 +10834,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10502,6 +10864,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10531,6 +10894,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10560,6 +10924,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10589,6 +10954,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10618,6 +10984,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10647,6 +11014,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10676,6 +11044,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10705,6 +11074,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10734,6 +11104,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10763,6 +11134,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10792,6 +11164,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "(đáp án chuẩn)",
+"flag": "",
 "imgs": []
 },
 {
@@ -10821,6 +11194,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10850,6 +11224,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10879,6 +11254,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10908,6 +11284,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10937,6 +11314,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10966,6 +11344,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -10995,6 +11374,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11024,6 +11404,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11053,6 +11434,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11082,6 +11464,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11111,6 +11494,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11140,6 +11524,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11169,6 +11554,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "Chưa tìm được câu gốc; B hợp lý nhất theo nội dung nhưng chưa xác nhận (độ tin cậy thấp–trung bình).",
 "imgs": []
 },
 {
@@ -11198,6 +11584,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11227,6 +11614,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11256,6 +11644,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11285,6 +11674,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11314,6 +11704,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11343,6 +11734,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11372,6 +11764,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11401,6 +11794,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11430,6 +11824,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11459,6 +11854,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11488,6 +11884,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11517,6 +11914,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11546,6 +11944,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11575,6 +11974,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11604,6 +12004,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11633,6 +12034,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11662,6 +12064,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11691,6 +12094,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11720,6 +12124,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11749,6 +12154,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11778,6 +12184,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11807,6 +12214,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11836,6 +12244,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11865,6 +12274,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11894,6 +12304,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11923,6 +12334,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11952,6 +12364,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -11981,6 +12394,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12010,6 +12424,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12039,6 +12454,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12068,6 +12484,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12097,6 +12514,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12126,6 +12544,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12155,6 +12574,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12184,6 +12604,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12213,6 +12634,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12242,6 +12664,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12271,6 +12694,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12300,6 +12724,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12329,6 +12754,7 @@ window.QUESTIONS = [
 "B"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12358,6 +12784,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12387,6 +12814,7 @@ window.QUESTIONS = [
 "D"
 ],
 "note": "",
+"flag": "D khớp với đột phá chiến lược 2011–2020 của Đại hội XI, nhưng chưa đối chiếu được văn kiện gốc (độ tin cậy trung bình).",
 "imgs": []
 },
 {
@@ -12416,6 +12844,7 @@ window.QUESTIONS = [
 "A"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 },
 {
@@ -12445,6 +12874,7 @@ window.QUESTIONS = [
 "C"
 ],
 "note": "",
+"flag": "",
 "imgs": []
 }
 ];
